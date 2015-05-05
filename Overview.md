@@ -13,7 +13,7 @@ The library uses a Cursor class to allow iteration over the collection elements.
 The library is designed to have no dependencies on other libraries but it should interact well with others.  Standard java interfaces are used where appropriate.  Class names were chosen so as not to conflict with Guava's immutable container class names or Hibernate's persistent container class names.
 
 [JImmutables Factory Methods](https://github.com/brianburton/java-immutable-collections/wiki/JImmutables-Factory-Methods)
-[Collections Overview](https://github.com/brianburton/java-immutable-collections/wiki/Collections-Overview)
+[Collections Overview](https://github.com/brianburton/java-immutable-collections/wiki/Collections-Overview)  
 [List Tutorial]
 [Map Tutorial]
 [Array Tutorial]
