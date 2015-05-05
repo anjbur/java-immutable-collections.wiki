@@ -36,5 +36,5 @@ The 1.6 release has been uploaded to the files section on SourceForge and is als
         <version>1.8</version>
     </dependency>
 
-[[members limit=20]]
-[[download_button]]
+Project Members:
+*[Brian Burton](https://github.com/brianburton) (admin)  
