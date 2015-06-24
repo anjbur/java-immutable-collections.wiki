@@ -38,3 +38,4 @@ The 1.6 release has been uploaded to the files section on SourceForge and is als
 
 **Project Members:**  
 [Brian Burton](https://github.com/brianburton) (admin)  
+[Angela Burton](https://github.com/anjbur)
